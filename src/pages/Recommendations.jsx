@@ -130,28 +130,28 @@ export default function Recommendations({
     };
 
     return (
-        <div className="p-6 space-y-6 bg-slate-900 min-h-screen text-slate-100">
+        <div className="p-6 space-y-6 bg-slate-50 min-h-screen text-slate-900 font-mono animate-fade-slide">
             {/* Header */}
             <div>
-                <h2 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-100 to-slate-400 flex items-center gap-2">
-                    <Brain className="w-6 h-6 text-indigo-400" /> AI Recommendation Engine
+                <h2 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-slate-900 via-slate-800 to-slate-600 flex items-center gap-2 font-sans">
+                    <Brain className="w-6 h-6 text-indigo-650" /> AI Recommendation Engine
                 </h2>
-                <p className="text-xs text-slate-400 font-mono">Weighted capability allocation algorithms & prompt analysis</p>
+                <p className="text-xs text-slate-500 font-mono">Weighted capability allocation algorithms & prompt analysis</p>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
                 {/* Left Side */}
                 <div className="lg:col-span-1 space-y-6">
                     {/* Project selector */}
-                    <div className="p-5 bg-slate-950/80 border border-slate-850 rounded-2xl flex flex-col gap-3 shadow-xl">
-                        <label className="block text-[11px] font-bold font-mono text-slate-400 uppercase tracking-wider">
+                    <div className="p-5 bg-white border border-slate-205 rounded-xl flex flex-col gap-3 shadow-sm">
+                        <label className="block text-[11px] font-bold font-mono text-slate-500 uppercase tracking-wider">
                             1. Choose Targeting Project
                         </label>
                         <div className="relative">
                             <select
                                 value={selectedProjId}
                                 onChange={(e) => setSelectedProjId(e.target.value)}
-                                className="w-full bg-slate-900 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-indigo-500/50 appearance-none font-semibold font-mono cursor-pointer"
+                                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-xs text-slate-900 focus:outline-none focus:border-indigo-500/50 appearance-none font-semibold font-mono cursor-pointer"
                             >
                                 {projects.map((p) => (
                                     <option key={p.id} value={p.id}>
@@ -163,18 +163,18 @@ export default function Recommendations({
                         </div>
 
                         {activeProject && (
-                            <div className="p-3 bg-slate-900/60 border border-slate-850 rounded-xl mt-1 relative font-mono">
-                                <span className="text-[9px] text-slate-400 uppercase block mb-1">Status Badge:</span>
+                            <div className="p-3 bg-slate-50 border border-slate-200 rounded-xl mt-1 relative font-mono">
+                                <span className="text-[9px] text-slate-500 uppercase block mb-1">Status Badge:</span>
                                 <span className={`text-[10px] px-2.5 py-0.5 rounded-full font-bold border ${activeProject.status === 'Assigned'
-                                    ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
-                                    : 'bg-amber-500/10 text-amber-400 border-amber-500/20'
+                                    ? 'bg-emerald-50 text-emerald-600 border-emerald-100'
+                                    : 'bg-amber-50 text-amber-600 border-amber-100'
                                     }`}>
                                     {activeProject.status}
                                 </span>
 
                                 {activeProject.assigned_to && (
-                                    <p className="text-[11px] text-slate-400 mt-2 font-mono">
-                                        Assigned: <strong className="text-white">{activeProject.assigned_to}</strong>
+                                    <p className="text-[11px] text-slate-600 mt-2 font-mono">
+                                        Assigned: <strong className="text-slate-900">{activeProject.assigned_to}</strong>
                                     </p>
                                 )}
                             </div>
@@ -183,25 +183,25 @@ export default function Recommendations({
 
                     {/* Spec tags */}
                     {activeAnalysis && (
-                        <div className="p-5 bg-slate-950/80 border border-slate-850 rounded-2xl space-y-3.5 shadow-xl">
-                            <h3 className="text-xs font-bold font-mono uppercase tracking-wider text-slate-400 border-b border-slate-850 pb-2 flex items-center gap-1.5">
-                                <Award className="w-4 h-4 text-indigo-400" /> Extracted Spec Tags
+                        <div className="p-5 bg-white border border-slate-205 rounded-xl space-y-3.5 shadow-sm">
+                            <h3 className="text-xs font-bold font-mono uppercase tracking-wider text-slate-500 border-b border-slate-150 pb-2 flex items-center gap-1.5 font-sans">
+                                <Award className="w-4 h-4 text-indigo-650" /> Extracted Spec Tags
                             </h3>
 
                             <div className="space-y-3">
-                                <p className="text-xs text-slate-300 leading-normal bg-slate-900/60 p-3 rounded-xl border border-slate-850 font-sans">
+                                <p className="text-xs text-slate-700 leading-normal bg-slate-50 p-3 rounded-xl border border-slate-200 font-sans">
                                     {activeAnalysis.summary}
                                 </p>
 
                                 <div className="flex flex-wrap gap-1.5 pt-1">
                                     {activeAnalysis.structured_requirements.frameworks.map((fw, idx) => (
-                                        <span key={idx} className="text-[10px] bg-sky-500/10 text-sky-400 border border-sky-500/20 py-0.5 px-2 rounded-lg font-mono font-semibold">{fw}</span>
+                                        <span key={idx} className="text-[10px] bg-sky-50 text-sky-600 border border-sky-100 py-0.5 px-2 rounded-lg font-mono font-semibold">{fw}</span>
                                     ))}
                                     {activeAnalysis.structured_requirements.programmingLanguages.map((pl, idx) => (
-                                        <span key={idx} className="text-[10px] bg-slate-900 border border-slate-800 text-slate-300 py-0.5 px-2 rounded-lg font-mono">{pl}</span>
+                                        <span key={idx} className="text-[10px] bg-slate-50 border border-slate-200 text-slate-700 py-0.5 px-2 rounded-lg font-mono font-semibold">{pl}</span>
                                     ))}
                                     {activeAnalysis.structured_requirements.databases.map((db, idx) => (
-                                        <span key={idx} className="text-[10px] bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 py-0.5 px-2 rounded-lg font-mono">{db}</span>
+                                        <span key={idx} className="text-[10px] bg-indigo-55/15 text-indigo-650 border border-indigo-100 py-0.5 px-2 rounded-lg font-mono font-semibold">{db}</span>
                                     ))}
                                 </div>
                             </div>
@@ -209,61 +209,61 @@ export default function Recommendations({
                     )}
 
                     {/* Sliders */}
-                    <div className="p-5 bg-slate-950/80 border border-slate-850 rounded-2xl space-y-4 shadow-xl font-mono">
-                        <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 border-b border-slate-850 pb-2.5 flex items-center gap-1.5">
-                            <Settings className="w-4 h-4 text-indigo-400" /> Adjust Scoring Parameters
+                    <div className="p-5 bg-white border border-slate-205 rounded-xl space-y-4 shadow-sm font-mono">
+                        <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-150 pb-2.5 flex items-center gap-1.5 font-sans">
+                            <Settings className="w-4 h-4 text-indigo-650" /> Adjust Scoring Parameters
                         </h3>
 
                         <div className="space-y-4">
                             <div className="space-y-1">
                                 <div className="flex justify-between text-xs">
-                                    <span className="text-slate-300 font-bold">Skills Match</span>
-                                    <span className="text-indigo-400">{skillsWeight}%</span>
+                                    <span className="text-slate-700 font-bold">Skills Match</span>
+                                    <span className="text-indigo-650 font-bold">{skillsWeight}%</span>
                                 </div>
                                 <input
                                     type="range" min="0" max="100"
                                     value={skillsWeight}
                                     onChange={(e) => setSkillsWeight(parseInt(e.target.value))}
-                                    className="w-full accent-indigo-400 bg-slate-900 rounded-lg h-1.5 cursor-pointer"
+                                    className="w-full accent-indigo-600 bg-slate-100 rounded-lg h-1.5 cursor-pointer"
                                 />
                             </div>
 
                             <div className="space-y-1">
                                 <div className="flex justify-between text-xs">
-                                    <span className="text-slate-300 font-bold">Experience Match</span>
-                                    <span className="text-indigo-400">{expWeight}%</span>
+                                    <span className="text-slate-700 font-bold">Experience Match</span>
+                                    <span className="text-indigo-650 font-bold">{expWeight}%</span>
                                 </div>
                                 <input
                                     type="range" min="0" max="100"
                                     value={expWeight}
                                     onChange={(e) => setExpWeight(parseInt(e.target.value))}
-                                    className="w-full accent-indigo-400 bg-slate-900 rounded-lg h-1.5 cursor-pointer"
+                                    className="w-full accent-indigo-600 bg-slate-100 rounded-lg h-1.5 cursor-pointer"
                                 />
                             </div>
 
                             <div className="space-y-1">
                                 <div className="flex justify-between text-xs">
-                                    <span className="text-slate-300 font-bold">Role Relevance</span>
-                                    <span className="text-indigo-400">{relevanceWeight}%</span>
+                                    <span className="text-slate-700 font-bold">Role Relevance</span>
+                                    <span className="text-indigo-650 font-bold">{relevanceWeight}%</span>
                                 </div>
                                 <input
                                     type="range" min="0" max="100"
                                     value={relevanceWeight}
                                     onChange={(e) => setRelevanceWeight(parseInt(e.target.value))}
-                                    className="w-full accent-indigo-400 bg-slate-900 rounded-lg h-1.5 cursor-pointer"
+                                    className="w-full accent-indigo-600 bg-slate-100 rounded-lg h-1.5 cursor-pointer"
                                 />
                             </div>
 
                             <div className="space-y-1">
                                 <div className="flex justify-between text-xs">
-                                    <span className="text-slate-300 font-bold">Workload availability</span>
-                                    <span className="text-indigo-400">{workloadWeight}%</span>
+                                    <span className="text-slate-700 font-bold">Workload Availability</span>
+                                    <span className="text-indigo-650 font-bold">{workloadWeight}%</span>
                                 </div>
                                 <input
                                     type="range" min="0" max="100"
                                     value={workloadWeight}
                                     onChange={(e) => setWorkloadWeight(parseInt(e.target.value))}
-                                    className="w-full accent-indigo-400 bg-slate-900 rounded-lg h-1.5 cursor-pointer"
+                                    className="w-full accent-indigo-600 bg-slate-100 rounded-lg h-1.5 cursor-pointer"
                                 />
                             </div>
                         </div>
@@ -272,11 +272,11 @@ export default function Recommendations({
 
                 {/* Right Side */}
                 <div className="lg:col-span-2 space-y-4">
-                    <div className="p-4 bg-slate-950/80 border border-slate-850 rounded-2xl flex items-center justify-between shadow-xl">
-                        <span className="text-xs font-bold uppercase tracking-wider text-slate-400 font-mono flex items-center gap-1.5">
-                            <Sliders className="w-4 h-4 text-indigo-400" /> Matching Output Ranked Log
+                    <div className="p-4 bg-white border border-slate-200 rounded-xl flex items-center justify-between shadow-sm">
+                        <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-mono flex items-center gap-1.5 font-sans">
+                            <Sliders className="w-4 h-4 text-indigo-650" /> Matching Output Ranked Log
                         </span>
-                        <span className="text-[10px] font-mono bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-full text-slate-400">
+                        <span className="text-[10px] font-mono bg-slate-50 border border-slate-200 px-2.5 py-1 rounded-full text-slate-500 font-bold">
                             {rankedScores.length} Profiles Graded
                         </span>
                     </div>
@@ -289,76 +289,76 @@ export default function Recommendations({
                             return (
                                 <div
                                     key={score.id}
-                                    className="p-5 bg-slate-950/80 border border-slate-850 rounded-2xl flex flex-col gap-3.5 relative hover:border-indigo-500/30 transition-all shadow-xl font-sans"
+                                    className="p-5 bg-white border border-slate-205 rounded-2xl flex flex-col gap-3.5 relative hover:border-indigo-500/40 transition-all shadow-sm group"
                                 >
-                                    <div className="absolute top-5 left-5 h-7 w-7 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center font-mono font-bold text-xs text-white shadow-inner">
+                                    <div className="absolute top-5 left-5 h-7 w-7 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center font-mono font-bold text-xs text-slate-500 shadow-inner">
                                         #{i + 1}
                                     </div>
 
                                     <div className="pl-10 flex justify-between items-start flex-wrap gap-2 text-xs">
                                         <div>
-                                            <h4 className="text-sm font-bold text-white flex items-center gap-2">
+                                            <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2 group-hover:text-indigo-650 transition-colors">
                                                 {score.name}
                                                 {isThisTarget && (
-                                                    <span className="text-[9px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-mono font-bold">Bound</span>
+                                                    <span className="text-[9px] bg-emerald-50 text-emerald-600 border border-emerald-100 px-2 py-0.5 rounded-full font-mono font-bold">Bound</span>
                                                 )}
                                             </h4>
-                                            <p className="text-[11px] text-slate-400 font-mono mt-0.5">{score.designation}</p>
+                                            <p className="text-[11px] text-slate-500 font-mono mt-0.5">{score.designation}</p>
                                         </div>
 
                                         <div className="text-right font-mono">
-                                            <span className="text-[10px] text-slate-400 uppercase block">Match Score</span>
-                                            <span className="text-xl font-extrabold text-emerald-400">{score.totalScore}%</span>
+                                            <span className="text-[10px] text-slate-500 uppercase block">Match Score</span>
+                                            <span className="text-xl font-extrabold text-emerald-650">{score.totalScore}%</span>
                                         </div>
                                     </div>
 
-                                    <div className="pl-10 grid grid-cols-4 gap-2 text-[9px] font-mono text-slate-400 border-t border-b border-slate-850 py-2">
+                                    <div className="pl-10 grid grid-cols-4 gap-2 text-[9px] font-mono text-slate-500 border-t border-b border-slate-100 py-2">
                                         <div>
                                             <span>Skills Match:</span>
-                                            <span className="text-slate-200 font-bold block">{score.breakdown.skills}%</span>
+                                            <span className="text-slate-800 font-bold block">{score.breakdown.skills}%</span>
                                         </div>
                                         <div>
                                             <span>Exp Ratio:</span>
-                                            <span className="text-slate-200 font-bold block">{score.breakdown.exp}%</span>
+                                            <span className="text-slate-800 font-bold block">{score.breakdown.exp}%</span>
                                         </div>
                                         <div>
                                             <span>Relevance:</span>
-                                            <span className="text-slate-200 font-bold block">{score.breakdown.relevance}%</span>
+                                            <span className="text-slate-800 font-bold block">{score.breakdown.relevance}%</span>
                                         </div>
                                         <div>
                                             <span>Availability:</span>
-                                            <span className="text-slate-200 font-bold block">{score.breakdown.workload}%</span>
+                                            <span className="text-slate-800 font-bold block">{score.breakdown.workload}%</span>
                                         </div>
                                     </div>
 
                                     <div className="pl-10 space-y-2 font-mono">
                                         {score.matched.length > 0 && (
                                             <div className="flex flex-wrap gap-1.5 items-center">
-                                                <span className="text-[9px] uppercase tracking-wider text-slate-400">Matching tags:</span>
+                                                <span className="text-[9px] uppercase tracking-wider text-slate-500">Matching tags:</span>
                                                 {score.matched.map((m, idx) => (
-                                                    <span key={idx} className="text-[9px] font-medium bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded-lg">{m}</span>
+                                                    <span key={idx} className="text-[9px] font-bold bg-emerald-55/15 border border-emerald-100 text-emerald-600 px-2 py-0.5 rounded-lg">{m}</span>
                                                 ))}
                                             </div>
                                         )}
 
                                         {score.missing.length > 0 && (
                                             <div className="flex flex-wrap gap-1.5 items-center">
-                                                <span className="text-[9px] uppercase tracking-wider text-slate-400">Gaps/Deficiencies:</span>
+                                                <span className="text-[9px] uppercase tracking-wider text-slate-550">Gaps/Deficiencies:</span>
                                                 {score.missing.map((m, idx) => (
-                                                    <span key={idx} className="text-[9px] bg-rose-500/10 border border-rose-500/20 text-rose-400 px-2 py-0.5 rounded-lg">{m}</span>
+                                                    <span key={idx} className="text-[9px] bg-rose-50 border border-rose-100 text-rose-600 px-2 py-0.5 rounded-lg">{m}</span>
                                                 ))}
                                             </div>
                                         )}
 
-                                        <p className="text-[11px] text-slate-300 bg-slate-900/60 p-3 border border-slate-850 rounded-xl leading-relaxed mt-1 font-sans">
-                                            <strong className="font-mono text-slate-400">Scoring Rationale:</strong> {score.reason}
+                                        <p className="text-[11px] text-slate-700 bg-slate-50 p-3 border border-slate-200 rounded-xl leading-relaxed mt-1 font-sans">
+                                            <strong className="font-mono text-slate-500">Scoring Rationale:</strong> {score.reason}
                                         </p>
                                     </div>
 
                                     <div className="pl-10 flex justify-end items-center pt-2 font-mono">
                                         <button
                                             onClick={() => onViewEmployeeProfile(score.id)}
-                                            className="px-3 py-1.5 text-xs text-slate-400 hover:text-white border border-transparent mr-2 cursor-pointer"
+                                            className="px-3 py-1.5 text-xs text-slate-450 hover:text-slate-900 border border-transparent mr-2 cursor-pointer font-bold transition-all"
                                         >
                                             View CV
                                         </button>
@@ -370,7 +370,7 @@ export default function Recommendations({
                                         ) : (
                                             <button
                                                 onClick={() => handleAssignResourceClick(score.id, score.name)}
-                                                className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-[10px] uppercase tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-lg shadow-emerald-500/10"
+                                                className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-[10px] uppercase tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-sm"
                                             >
                                                 <UserCheck className="w-3.5 h-3.5" /> Allocate Consultant
                                             </button>
