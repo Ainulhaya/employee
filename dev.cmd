@@ -1,0 +1,3 @@
+@echo off
+echo Starting React + Vite development server...
+npm.cmd run dev

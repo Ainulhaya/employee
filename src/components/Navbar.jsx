@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Bell, User, LogOut, Cpu } from 'lucide-react';
+import { Bell, User, LogOut, Cpu, Sparkles } from 'lucide-react';
 
 export default function Navbar({ adminUser, onLogout }) {
   const [showNotifications, setShowNotifications] = useState(false);
@@ -9,17 +9,17 @@ export default function Navbar({ adminUser, onLogout }) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-800 glass bg-slate-900/80 backdrop-blur-md px-6 py-4 flex items-center justify-between">
+    <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-xl px-6 py-3.5 flex items-center justify-between">
       {/* Brand Logo */}
       <div className="flex items-center gap-3">
-        <div className="p-2 bg-emerald-500/10 rounded-lg border border-emerald-500/20 text-emerald-400">
-          <Cpu className="w-6 h-6 micro-pulse" />
+        <div className="p-2.5 bg-indigo-500/10 rounded-xl border border-indigo-500/20 text-indigo-400 shadow-lg shadow-indigo-500/5">
+          <Cpu className="w-5 h-5 micro-pulse text-indigo-400" />
         </div>
         <div>
-          <h1 className="font-bold text-lg tracking-tight text-white flex items-center gap-2">
-            SkillMatch <span className="text-xs bg-emerald-500/15 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-mono font-normal">AI Engine</span>
+          <h1 className="font-bold text-base tracking-tight text-white flex items-center gap-2">
+            SkillMatch <span className="text-[10px] bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-2 py-0.5 rounded-full font-mono font-semibold">AI Platform</span>
           </h1>
-          <p className="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Software House Staffing Platform</p>
+          <p className="text-[10px] text-slate-400 uppercase tracking-wider font-mono">Enterprise Resource Staffing</p>
         </div>
       </div>
 
@@ -29,23 +29,23 @@ export default function Navbar({ adminUser, onLogout }) {
         <div className="relative">
           <button 
             onClick={() => setShowNotifications(!showNotifications)}
-            className="p-2 rounded-lg hover:bg-slate-800 border border-transparent hover:border-slate-700 text-slate-400 hover:text-white transition-all cursor-pointer"
+            className="p-2 rounded-xl hover:bg-slate-900 border border-transparent hover:border-slate-800 text-slate-400 hover:text-white transition-all cursor-pointer relative"
           >
-            <Bell className="w-5 h-5" />
-            <span className="absolute top-[6px] right-[6px] w-2.5 h-2.5 bg-emerald-400 rounded-full border border-slate-950"></span>
+            <Bell className="w-4 h-4" />
+            <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-emerald-400 rounded-full border border-slate-950"></span>
           </button>
           
           {showNotifications && (
-            <div className="absolute right-0 mt-2.5 w-80 bg-slate-950 border border-slate-850 rounded-xl shadow-2xl p-4 z-50">
+            <div className="absolute right-0 mt-3 w-80 bg-slate-950 border border-slate-800 rounded-2xl shadow-2xl p-4 z-50">
               <div className="flex justify-between items-center mb-3">
-                <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400">System Notifications</h4>
-                <span className="text-[10px] bg-slate-850 text-slate-300 px-1.5 py-0.5 rounded">2 Total</span>
+                <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-400 font-mono">System Activity</h4>
+                <span className="text-[10px] bg-slate-900 text-slate-300 px-2 py-0.5 rounded-full border border-slate-800 font-mono">2 Recent</span>
               </div>
-              <div className="space-y-2.5">
+              <div className="space-y-2">
                 {notifications.map((n) => (
-                  <div key={n.id} className="p-2.5 rounded-lg bg-slate-900/50 hover:bg-slate-900 border border-slate-850 flex flex-col gap-1 cursor-pointer">
+                  <div key={n.id} className="p-3 rounded-xl bg-slate-900/60 hover:bg-slate-900 border border-slate-850 flex flex-col gap-1 transition-colors cursor-pointer">
                     <p className="text-xs text-slate-200 leading-normal">{n.text}</p>
-                    <span className="text-[9px] text-slate-500">{n.time}</span>
+                    <span className="text-[9px] text-slate-500 font-mono">{n.time}</span>
                   </div>
                 ))}
               </div>
@@ -54,10 +54,10 @@ export default function Navbar({ adminUser, onLogout }) {
         </div>
 
         {/* Profile Card Summary */}
-        <div className="h-6 w-px bg-slate-800"></div>
+        <div className="h-5 w-px bg-slate-800"></div>
 
         <div className="flex items-center gap-3">
-          <div className="h-9 w-9 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-emerald-400 font-bold font-mono">
+          <div className="h-8 w-8 rounded-xl bg-gradient-to-tr from-indigo-500/20 to-sky-500/20 border border-indigo-500/30 flex items-center justify-center text-indigo-300 font-bold font-mono text-xs shadow-inner">
             {adminUser?.name?.slice(0, 2).toUpperCase() || 'AD'}
           </div>
           <div className="hidden sm:block">
@@ -70,8 +70,8 @@ export default function Navbar({ adminUser, onLogout }) {
 
         <button 
           onClick={onLogout}
-          className="p-2 rounded-lg bg-red-500/10 hover:bg-red-500/20 border border-red-500/20 hover:border-red-500/30 text-red-400 hover:text-red-300 transition-all cursor-pointer ml-1"
-          title="Logout Sessions"
+          className="p-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/20 hover:border-rose-500/30 text-rose-400 hover:text-rose-300 transition-all cursor-pointer"
+          title="Logout Session"
         >
           <LogOut className="w-4 h-4" />
         </button>
