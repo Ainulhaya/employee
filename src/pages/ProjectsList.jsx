@@ -89,7 +89,7 @@ export default function ProjectsList({
 
                     <button
                         onClick={() => setIsAddModalOpen(true)}
-                        className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 shadow-md cursor-pointer font-mono"
+                        className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 shadow-md cursor-pointer font-mono"
                     >
                         <Plus className="w-4 h-4" /> Add Project Record
                     </button>
@@ -309,7 +309,7 @@ export default function ProjectsList({
                                 </button>
                                 <button
                                     type="submit"
-                                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl transition-colors cursor-pointer shadow-md"
+                                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl transition-colors cursor-pointer shadow-md"
                                 >
                                     Create Project
                                 </button>

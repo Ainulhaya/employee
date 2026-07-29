@@ -9,7 +9,7 @@ export default function Navbar({ adminUser, onLogout }) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/80 backdrop-blur-xl px-6 py-3.5 flex items-center justify-between">
+    <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-slate-50/90 backdrop-blur-xl px-6 py-3.5 flex items-center justify-between">
       {/* Brand Logo */}
       <div className="flex items-center gap-3">
         <div className="p-2.5 bg-indigo-500/10 rounded-xl border border-indigo-500/20 text-indigo-600 shadow-sm">

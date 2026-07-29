@@ -39,7 +39,7 @@ export default function ProjectDetails({ project, onBack, onNavigateToRecommenda
 
                 <button
                     onClick={() => onNavigateToRecommendations(project.id)}
-                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 shadow-md cursor-pointer font-mono"
+                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 shadow-md cursor-pointer font-mono"
                 >
                     <Brain className="w-4 h-4" /> Run AI Skill Match Engine
                 </button>
@@ -108,7 +108,7 @@ export default function ProjectDetails({ project, onBack, onNavigateToRecommenda
                     ) : (
                         <button
                             onClick={() => onNavigateToRecommendations(project.id)}
-                            className="px-3.5 py-1.5 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-xs font-mono transition-colors cursor-pointer"
+                            className="px-3.5 py-1.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs font-mono transition-colors cursor-pointer"
                         >
                             Match Candidate
                         </button>

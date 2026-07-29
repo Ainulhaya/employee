@@ -159,7 +159,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 flex flex-col font-sans">
+    <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
       {/* Top Navbar */}
       <Navbar adminUser={adminUser} onLogout={handleLogout} />
 
@@ -174,7 +174,7 @@ export default function App() {
         />
 
         {/* Dynamic Route Content */}
-        <main className="flex-1 overflow-x-hidden overflow-y-auto bg-slate-900 flex flex-col">
+        <main className="flex-1 overflow-x-hidden overflow-y-auto bg-slate-50 flex flex-col">
           {activePage === 'dashboard' && (
             <Dashboard
               projects={projects}

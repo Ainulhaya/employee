@@ -48,7 +48,7 @@ export default function EmployeeList({ employees, onDeleteEmployee, onViewEmploy
                 </div>
                 <button
                     onClick={onAddEmployee}
-                    className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 cursor-pointer shadow-md"
+                    className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs tracking-wider transition-all flex items-center gap-2 cursor-pointer shadow-md"
                 >
                     <UserPlus className="w-4 h-4" /> Add Specialist
                 </button>

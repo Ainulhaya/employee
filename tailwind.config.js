@@ -7,100 +7,105 @@ export default {
     theme: {
         extend: {
             colors: {
-                // Soft Warm Alabaster/Cream instead of pure white
-                white: '#FAF8F5',
+                // Pure White Cards as requested
+                white: '#FFFFFF',
 
-                // Slate mapped to warm sand/oatmeal/charcoal tones
+                // Slate mapped to rich lilac tones
                 slate: {
-                    50: '#F5F2EB',   // base app background (warm sand)
-                    100: '#EBE6DB',  // slightly darker warm sand
-                    200: '#DFD9CD',  // standard dividers
-                    205: '#DFD9CD',  // custom shade mapping
-                    250: '#D0C8B6',  // boundary borders
-                    300: '#D0C8B6',  // details panels
-                    400: '#AFA38E',  // subtle subheadings
-                    500: '#8E806A',  // body text / settings
-                    600: '#746754',  // medium dark labels
-                    650: '#5A4F3F',  // custom shade mapping
-                    705: '#4C4235',  // custom shade mapping
-                    700: '#4C4235',  // dark labels
-                    800: '#41372B',  // dark cards / panels
-                    805: '#342D24',  // custom shade mapping
-                    850: '#342D24',  // custom border overrides
-                    900: '#231E18',  // primary titles / headers
-                    950: '#15120E',  // deep warm black-brown
+                    50: '#C3B4E0',   // Rich visible lilac page background
+                    100: '#B8A8D9',  // Deeper lilac scroll track / sub-panel
+                    200: '#AE9ED5',  // Standard UI dividers
+                    205: '#AE9ED5',  // Custom shade mapping
+                    250: '#A493CE',  // Detail pane lines
+                    300: '#A493CE',
+                    400: '#9A8EAF',  // Secondary text / muted labels
+                    500: '#7A6E90',  // Medium text
+                    600: '#5B5368',  // Soft gray-purple secondary text
+                    650: '#4A4257',  // Custom shade mapping
+                    705: '#3B3348',  // Custom shade mapping
+                    700: '#4A4257',
+                    800: '#3B3348',  // Deep text
+                    805: '#281B3C',  // Custom shade mapping
+                    850: '#281B3C',
+                    900: '#281B3C',  // Dark plum headings / primary text
+                    950: '#170C28',
+                    955: '#FFFFFF',  // White text for buttons
                 },
 
-                // Indigo mapped to beautiful terracotta/rust tones
+                // Indigo mapped to elegant, muted amethyst/purple accents
                 indigo: {
-                    50: '#FAF2EF',
-                    55: '#FAF2EF',   // custom shade mapping
-                    100: '#F5E4DD',
-                    150: '#ECCBBF',  // custom shade mapping
-                    200: '#E3B2A2',
-                    300: '#D28570',
-                    400: '#C15D43',
-                    405: '#C15D43',  // custom shade mapping
-                    500: '#AB4A32',  // standard interactive CTA buttons
-                    600: '#8E3A26',  // core buttons hover state
-                    605: '#8E3A26',  // custom shade mapping
-                    650: '#722D1D',  // custom active labels / icons
-                    700: '#722D1D',  // deep terracotta labels
-                    800: '#5A2216',
-                    900: '#431910',
+                    50: '#F7F5FA',
+                    55: '#F7F5FA',   // Custom shade mapping
+                    100: '#EEE9F5',
+                    150: '#DFD6EB',  // Custom shade mapping
+                    200: '#CFBFDE',
+                    300: '#B096C9',
+                    400: '#906FB3',
+                    405: '#906FB3',  // Custom shade mapping
+                    500: '#7A559E',  // Main purple action CTA background
+                    600: '#664188',  // Darker purple hover state
+                    605: '#664188',  // Custom shade mapping
+                    650: '#532E74',  // Custom active labels and headings
+                    700: '#532E74',
+                    800: '#3A1A54',
+                    900: '#250F3B',
                 },
 
-                // Muted sage green instead of emerald/green
+                // Sky mapped to elegant muted periwinkle blue
+                sky: {
+                    50: '#F2F4FA',
+                    100: '#E4E9F5',
+                    200: '#C3CEEB',
+                    300: '#9CBCC0',
+                    400: '#7991C9',
+                    405: '#7991C9',  // Custom shade mapping
+                    500: '#5F77B0',  // Passive status accent blue
+                    600: '#4A5F94',
+                    700: '#384976',
+                },
+
+                // Emerald mapped to soft herbal sage green
                 emerald: {
-                    50: '#F4F6F4',
-                    55: '#E7EBE6',   // custom shade mapping
-                    100: '#E7EBE6',
-                    200: '#CFD9CD',
-                    300: '#B1C2AF',
-                    400: '#8CA689',
-                    500: '#6E8C6B',  // primary action / success green
-                    600: '#557252',  // deep active green hover
-                    650: '#41573E',  // custom shade mapping
+                    50: '#F2F6F3',
+                    150: '#E3EDE5',  // Custom shade mapping
+                    55: '#E3EDE5',   // Custom shade mapping
+                    100: '#E3EDE5',
+                    200: '#C3D9C9',
+                    300: '#9FBEA7',
+                    400: '#77A080',
+                    500: '#5A8563',  // Sage indicator for success fits
+                    600: '#42694A',
+                    650: '#42694A',  // Custom shade mapping
                     800: '#324430',
                 },
 
-                // Soft muted sky/teal blue instead of sky
-                sky: {
-                    50: '#F1F6F8',
-                    100: '#DEEBEB',
-                    200: '#BDD5D7',
-                    300: '#9CBCC0',
-                    400: '#739AA0',
-                    405: '#739AA0',  // custom shade mapping
-                    500: '#578289',  // passive status/information
-                    600: '#436970',
-                    700: '#345258',
-                },
-
-                // Muted deep rose gold / antique rose instead of bright red
+                // Rose mapped to elegant muted orchid/plum red
                 rose: {
-                    50: '#FAF2F3',
-                    100: '#F5E3E5',
-                    200: '#ECCACF',
-                    300: '#E3AFB7',
-                    400: '#C97784',
-                    500: '#B25464',  // danger indicators / release resource
-                    600: '#933C4B',
-                    650: '#933C4B',  // custom shade mapping
-                    700: '#762B37',
+                    50: '#FAF3F7',
+                    100: '#F4E7F0',
+                    150: '#E6CFDE',  // Custom shade mapping
+                    200: '#E6CFDE',
+                    300: '#D2AED4',
+                    400: '#B88BB8',
+                    500: '#A36BA3',  // Orchid accent red for allocations releases
+                    600: '#8B508B',
+                    650: '#8B508B',  // Custom shade mapping
+                    700: '#6E386E',
                 },
 
-                // Warm, rich gold/ochre instead of standard amber
+                // Amber mapped to soft gold/sepia warning tones
                 amber: {
-                    50: '#FCF8F0',
-                    100: '#F7EDDC',
-                    250: '#EEDBBD',  // custom shade mapping
-                    300: '#EEDBBD',
-                    400: '#D5B782',
-                    500: '#BF9858',  // warning indicators / high priority status
-                    600: '#A47B3E',
-                    605: '#A47B3E',  // custom shade mapping
-                    700: '#86602D',
+                    50: '#FBFAF2',
+                    100: '#F7F5E3',
+                    150: '#ECE7C4',  // Custom shade mapping
+                    250: '#ECE7C4',  // Custom shade mapping
+                    300: '#ECE7C4',
+                    400: '#D1C98F',
+                    500: '#B2A96B',  // Warn/Priority active yellow
+                    650: '#938A52',  // Custom shade mapping
+                    600: '#938A52',
+                    605: '#938A52',  // Custom shade mapping
+                    700: '#7E7642',
                 }
             }
         },

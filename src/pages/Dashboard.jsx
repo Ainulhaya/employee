@@ -392,7 +392,7 @@ export default function Dashboard({
                       {!targetProject?.assigned_to && (
                         <button
                           onClick={() => handleAssign(rec.employee_id, rec.name)}
-                          className="px-3.5 py-1.5 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold rounded-xl text-xs font-mono transition-colors cursor-pointer shadow-md shadow-emerald-505/10"
+                          className="px-3.5 py-1.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs font-mono transition-colors cursor-pointer shadow-md shadow-emerald-505/10"
                         >
                           Approve & Assign Developer
                         </button>

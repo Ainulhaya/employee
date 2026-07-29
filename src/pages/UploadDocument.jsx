@@ -282,7 +282,7 @@ export default function UploadDocument({ onAddProject, onNavigateToRecommendatio
                         disabled={parsingState !== 'parsed'}
                         onClick={handleSaveToPipeline}
                         className={`w-full py-3 rounded-xl font-bold text-xs tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer font-mono shadow-sm ${parsingState === 'parsed'
-                            ? 'bg-emerald-500 hover:bg-emerald-600 text-slate-955 shadow-md'
+                            ? 'bg-emerald-500 hover:bg-emerald-600 text-white shadow-md'
                             : 'bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200 shadow-none'
                             }`}
                     >

@@ -92,7 +92,7 @@ export default function SkillsList({ skills, employees, onAddSkill, onEditSkill,
 
                 <button
                     onClick={handleOpenAddModal}
-                    className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-xs tracking-wider transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer font-mono"
+                    className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs tracking-wider transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer font-mono"
                 >
                     <Plus className="w-4 h-4" /> Add Technical Skill
                 </button>
@@ -265,7 +265,7 @@ export default function SkillsList({ skills, employees, onAddSkill, onEditSkill,
                                 </button>
                                 <button
                                     type="submit"
-                                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl transition-colors cursor-pointer shadow-md font-mono"
+                                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl transition-colors cursor-pointer shadow-md font-mono"
                                 >
                                     {editingSkill ? 'Save Changes' : 'Create Skill'}
                                 </button>

@@ -23,11 +23,11 @@ export default function Sidebar({ activePage, setActivePage, sidebarOpen, setSid
   ];
 
   return (
-    <aside className={`bg-white border-r border-slate-200 transition-all duration-300 relative ${sidebarOpen ? 'w-64' : 'w-20'} flex flex-col`}>
+    <aside className={`bg-slate-100 border-r border-slate-200 transition-all duration-300 relative ${sidebarOpen ? 'w-64' : 'w-20'} flex flex-col`}>
       {/* Sidebar Toggle button on desktop */}
       <button
         onClick={() => setSidebarOpen(!sidebarOpen)}
-        className="absolute top-5 -right-3 bg-white border border-slate-200 hover:border-indigo-500/50 p-1.5 rounded-full text-slate-500 hover:text-indigo-650 cursor-pointer shadow-md z-50 transition-all"
+        className="absolute top-5 -right-3 bg-slate-50 border border-slate-200 hover:border-indigo-500/50 p-1.5 rounded-full text-slate-500 hover:text-indigo-650 cursor-pointer shadow-md z-50 transition-all"
       >
         {sidebarOpen ? <ChevronLeft className="w-3.5 h-3.5" /> : <Menu className="w-3.5 h-3.5" />}
       </button>
@@ -77,7 +77,7 @@ export default function Sidebar({ activePage, setActivePage, sidebarOpen, setSid
 
       {/* Sidebar Footer info */}
       {sidebarOpen && (
-        <div className="p-3.5 mx-3 my-4 bg-slate-50 border border-slate-200 rounded-2xl space-y-1">
+        <div className="p-3.5 mx-3 my-4 bg-white border border-slate-200 rounded-2xl space-y-1">
           <p className="text-[10px] text-slate-500 font-mono">Matching Engine Weights</p>
           <div className="flex justify-between items-center">
             <span className="text-[10px] font-mono text-emerald-700 font-bold bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-md">

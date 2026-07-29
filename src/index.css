@@ -6,52 +6,50 @@
   body {
     margin: 0;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    background-color: #F5F2EB;
-    /* Oatmeal / Sand background instead of #f8fafc */
-    color: #231E18;
-    /* Soft charcoal instead of #0f172a */
+    background-color: #C3B4E0;
+    /* Rich visible lilac page canvas */
+    color: #281B3C;
+    /* Dark plum charcoal */
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 }
 
-/* Custom Scrollbars for Premium Warm Theme */
+/* Custom Scrollbars — Soft Lilac Theme */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #EBE6DB;
-  /* slate-100 warm sand equivalent */
+  background: #D3CAEA;
+  /* slate-100 deeper lavender track */
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #DFD9CD;
-  /* slate-200 boundary equivalent */
+  background: #C5BADE;
+  /* slate-200 visible lavender thumb */
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #AEA38E;
-  /* slate-400 equivalent */
+  background: #B9AEDD;
+  /* slate-300 deeper hover thumb */
 }
 
-/* Glassmorphism & Panel Utilities for Premium Warm Theme - avoiding plain white */
+/* Glassmorphism & Panel Utilities — Soft Lilac */
 .glass-panel {
-  background: rgba(250, 248, 245, 0.85);
-  /* Tinted Warm Alabaster */
+  background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(222, 217, 205, 0.8);
+  border: 1px solid rgba(223, 217, 232, 0.8);
 }
 
 .glass-card {
-  background: rgba(250, 248, 245, 0.95);
-  /* Tinted Warm Alabaster */
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(222, 217, 205, 0.8);
+  border: 1px solid rgba(223, 217, 232, 0.8);
 }
 
 .glass-card-hover {
@@ -59,38 +57,41 @@
 }
 
 .glass-card-hover:hover {
-  background: rgba(250, 248, 245, 1);
-  border-color: rgba(171, 74, 50, 0.4);
-  /* Terracotta highlight */
+  background: rgba(255, 255, 255, 1);
+  border-color: rgba(122, 85, 158, 0.4);
+  /* Amethyst/Purple highlight */
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px -10px rgba(35, 30, 24, 0.08), 0 0 15px -5px rgba(171, 74, 50, 0.15);
+  box-shadow: 0 10px 20px -10px rgba(40, 27, 60, 0.08), 0 0 15px -5px rgba(122, 85, 158, 0.15);
 }
 
-/* Subtle glowing accents for Premium Warm Theme */
+/* Subtle glowing accents — Soft Lilac */
 .glow-emerald {
-  box-shadow: 0 0 15px -3px rgba(110, 140, 107, 0.2);
+  box-shadow: 0 0 15px -3px rgba(90, 133, 99, 0.2);
 }
 
 .glow-indigo {
-  box-shadow: 0 0 15px -3px rgba(171, 74, 50, 0.2);
+  box-shadow: 0 0 15px -3px rgba(122, 85, 158, 0.22);
 }
 
 .glow-sky {
-  box-shadow: 0 0 15px -3px rgba(87, 130, 137, 0.2);
+  box-shadow: 0 0 15px -3px rgba(95, 119, 176, 0.2);
 }
 
-/* Text Gradients for Premium Warm Theme */
+/* Text Gradients — Soft Lilac */
 .text-gradient-primary {
-  background: linear-gradient(135deg, #231E18 0%, #4C4235 60%, #746754 100%);
+  background: linear-gradient(135deg, #281B3C 0%, #5B4C6E 60%, #8D7EA0 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-accent {
-  background: linear-gradient(135deg, #AB4A32 0%, #578289 50%, #557252 100%);
+  background: linear-gradient(135deg, #7A559E 0%, #5F77B0 50%, #5A8563 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
 
 /* Soft pulse micro-animation */
 @keyframes softPulse {
@@ -138,7 +139,7 @@
 
 .btn-animate:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px -2px rgba(171, 74, 50, 0.12);
+  box-shadow: 0 4px 12px -2px rgba(122, 85, 158, 0.15);
   filter: brightness(1.03);
 }
 

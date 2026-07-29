@@ -370,7 +370,7 @@ export default function Recommendations({
                                         ) : (
                                             <button
                                                 onClick={() => handleAssignResourceClick(score.id, score.name)}
-                                                className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-955 font-bold rounded-xl text-[10px] uppercase tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-sm"
+                                                className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl text-[10px] uppercase tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-sm"
                                             >
                                                 <UserCheck className="w-3.5 h-3.5" /> Allocate Consultant
                                             </button>
